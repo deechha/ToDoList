@@ -1,0 +1,94 @@
+/* Container for the whole app */
+.container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #222; /* dark background */
+  color: white;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* Todo item styling */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000; /* black background */
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.todo-item span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+/* Completed task: strike-through */
+.todo-item span.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.delete-btn {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* ---------- Create Component Styling ---------- */
+.create-container {
+  display: flex;
+  margin-bottom: 20px;
+  background-color: #000;   /* black background like todo items */
+  padding: 10px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+.create-container input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #444; /* subtle border */
+  background-color: #222;  /* dark input background */
+  color: white;
+  font-size: 16px;
+}
+
+.create-container input::placeholder {
+  color: #aaa; /* placeholder color */
+}
+
+.create-container button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0a84ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.create-container button:hover {
+  background-color: #0066cc;
+}
